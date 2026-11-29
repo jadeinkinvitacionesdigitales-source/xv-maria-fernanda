@@ -389,6 +389,14 @@ body.cerrada .portada *{animation-play-state:paused!important}
 .sobre-regalo.abierto .carta{transform:translateY(-62%);z-index:3}
 .regalo-texto{min-height:1.4em}
 
+/* ---------- Páginas: portada y luego la invitación ---------- */
+.portada{transition:opacity .7s ease,transform .7s ease}
+.portada.saliendo{opacity:0;transform:scale(1.08)}
+body.pagina2 .columna{display:none}
+body.pagina3 .portada{display:none}
+body.pagina3 .columna{animation:subir .9s backwards;background:rgba(18,2,28,.9);min-height:100vh}
+body.pagina3 .columna > .foto-grande:first-child{margin-top:0;border-top:0}
+
 /* ---------- Destellos ---------- */
 #destellos{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
 
@@ -776,7 +784,8 @@ body.cerrada .portada *{animation-play-state:paused!important}
 
   // ---------- Sobre de entrada ----------
   var entrada = document.getElementById("entrada"), abrir = document.getElementById("abrir");
-  document.body.classList.add("cerrada");
+  // Tres páginas: sobre, portada y luego la invitación
+  document.body.classList.add("cerrada", "pagina2");
   window.scrollTo(0, 0);
   function entrar(){
     entrada.classList.add("fuera");
@@ -791,9 +800,15 @@ body.cerrada .portada *{animation-play-state:paused!important}
     setTimeout(entrar, quieto ? 0 : 1900);
   });
   document.getElementById("saltar").addEventListener("click", entrar);
+  var portada = document.querySelector(".portada");
   document.getElementById("ver").addEventListener("click", function(e){
     e.preventDefault();
-    document.getElementById("invitacion").scrollIntoView({ behavior: quieto ? "auto" : "smooth" });
+    portada.classList.add("saliendo");
+    setTimeout(function(){
+      document.body.classList.replace("pagina2", "pagina3");
+      window.scrollTo(0, 0);
+      fiesta();
+    }, quieto ? 0 : 700);
   });
 
   // ---------- Sobre de regalos ----------
