@@ -21,26 +21,26 @@
 <title>XV María Fernanda</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="google" content="notranslate">
-<meta name="theme-color" content="#120a2e">
+<meta name="theme-color" content="#12021c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;600&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* Una columna tipo celular: atardecer en Nueva York (índigo, morado, coral y luces doradas), letreros de calle como títulos */
+/* Una columna tipo celular: noche ciruela con fucsia, rosa claro y dorado; alto contraste */
 :root{
   color-scheme:dark;
-  --noche:#120a2e;
-  --indigo:#251763;
-  --violeta:#8a4dff;
-  --lavanda:#c9a8ff;
-  --fucsia:#ff3fa4;
-  --coral:#ff8a6b;
-  --dorado:#ffc76b;
-  --perla:#fbf3ff;
-  --suave:#cfc2ea;
-  --linea:rgba(201,168,255,.32);
-  --atardecer:linear-gradient(100deg,#c9a8ff 0%,#ff8fd0 50%,#ffb48a 100%);
-  --boton:linear-gradient(100deg,#7b4dff 0%,#ff3fa4 60%,#ff8a6b 100%);
+  --noche:#12021c;
+  --indigo:#3a0a3f;
+  --violeta:#d6187f;
+  --lavanda:#ff9fd0;
+  --fucsia:#ff2d95;
+  --coral:#ff6fb5;
+  --dorado:#ffd57a;
+  --perla:#ffffff;
+  --suave:#ffeaf5;
+  --linea:rgba(255,213,122,.42);
+  --atardecer:linear-gradient(100deg,#ffd57a 0%,#fff6dc 25%,#ff8cc6 50%,#fff6dc 75%,#ffd57a 100%);
+  --boton:linear-gradient(100deg,#c20e72 0%,#ff2d95 55%,#c20e72 100%);
   --script:"Great Vibes","Brush Script MT",cursive;
   --serif:"Cinzel","Times New Roman",serif;
   --texto:"Montserrat","Segoe UI",system-ui,sans-serif;
@@ -62,8 +62,8 @@ a{color:inherit}
   background:var(--noche) url("assets/fondo.webp") center 62%/cover no-repeat;
 }
 .fondo::after{
-  content:"";position:absolute;inset:0;mix-blend-mode:color;opacity:.5;
-  background:linear-gradient(180deg,#4a2fd0 0%,#8a4dff 34%,#ff4fa8 58%,#ff8a5c 72%,#3b22a8 100%);
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(18,2,28,.55) 0%,rgba(18,2,28,.15) 45%,rgba(18,2,28,.35) 75%,rgba(18,2,28,.85) 100%);
 }
 
 /* ---------- Portada ---------- */
@@ -78,20 +78,20 @@ a{color:inherit}
 }
 .marquesina{
   font-family:var(--serif);letter-spacing:.32em;font-size:12px;text-transform:uppercase;color:var(--dorado);
-  text-shadow:0 0 6px rgba(18,10,46,.9),0 0 14px rgba(18,10,46,.8);
+  text-shadow:0 0 6px rgba(18,2,28,.9),0 0 14px rgba(18,2,28,.8);
 }
-.tiara{width:min(46%,190px);margin-top:10px;margin-bottom:-10px;filter:drop-shadow(0 0 8px rgba(201,168,255,.8))}
+.tiara{width:min(46%,190px);margin-top:10px;margin-bottom:-10px;filter:drop-shadow(0 0 8px rgba(255,159,208,.8))}
 /* XV perlado, con brillo morado y rosa */
 .xv{
   font-family:var(--serif);font-weight:600;font-size:clamp(84px,27vw,132px);line-height:1;letter-spacing:.02em;
   background:linear-gradient(115deg,#ffffff 0%,#e3d2ff 20%,#fff6fb 36%,#f2a6d0 52%,#ffffff 66%,#ffd2b8 84%,#f1e6ff 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 0 3px rgba(255,255,255,.7)) drop-shadow(0 0 12px rgba(138,77,255,.9)) drop-shadow(0 0 30px rgba(255,63,164,.5));
+  filter:drop-shadow(0 0 3px rgba(255,255,255,.7)) drop-shadow(0 0 12px rgba(255,45,149,.9)) drop-shadow(0 0 30px rgba(255,63,164,.5));
 }
 .nombre{
   font-family:var(--script);font-weight:400;
   font-size:clamp(50px,15vw,80px);line-height:1.05;color:#ffd9f0;
-  text-shadow:0 0 10px rgba(138,77,255,.8),0 0 30px rgba(255,63,164,.45);
+  text-shadow:0 0 10px rgba(255,45,149,.8),0 0 30px rgba(255,63,164,.45);
   animation:encender 2.2s ease-out 1;
 }
 @keyframes encender{0%{opacity:.35}8%{opacity:1}12%{opacity:.4}18%{opacity:1}24%{opacity:.6}30%,100%{opacity:1}}
@@ -102,13 +102,13 @@ a{color:inherit}
 }
 .fecha-linea span{border-block:1px solid var(--linea);padding:6px 0;font-size:14px;letter-spacing:.22em}
 .fecha-linea b{font-size:44px;font-weight:600;line-height:1;color:var(--dorado);text-shadow:0 0 14px rgba(255,199,107,.6)}
-.dia-semana{font-family:var(--serif);letter-spacing:.3em;font-size:12px;color:var(--perla);margin-top:2px;text-shadow:0 0 8px rgba(18,10,46,.9)}
+.dia-semana{font-family:var(--serif);letter-spacing:.3em;font-size:12px;color:var(--perla);margin-top:2px;text-shadow:0 0 8px rgba(18,2,28,.9)}
 
 /* ---------- Estructura ---------- */
 /* Velo índigo sobre el fondo para que el texto se lea bien */
 .columna{
   max-width:520px;margin:0 auto;
-  background:linear-gradient(180deg,rgba(18,10,46,0) 0,rgba(18,10,46,.86) 160px);
+  background:linear-gradient(180deg,rgba(18,2,28,0) 0,rgba(18,2,28,.86) 160px);
   padding-left:max(16px,env(safe-area-inset-left,0px));
   padding-right:max(16px,env(safe-area-inset-right,0px));
 }
@@ -118,7 +118,7 @@ a{color:inherit}
   font-family:var(--letrero);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:13px;
   color:var(--perla);background:var(--indigo);
   border:2px solid var(--lavanda);border-radius:4px;padding:5px 14px;
-  box-shadow:0 0 0 3px var(--noche),0 0 0 4px var(--linea),0 0 18px rgba(138,77,255,.45);
+  box-shadow:0 0 0 3px var(--noche),0 0 0 4px var(--linea),0 0 18px rgba(255,45,149,.45);
 }
 .letrero small{font-size:10px;letter-spacing:.1em;color:var(--dorado);border-left:1px solid var(--linea);padding-left:10px}
 .titulo{
@@ -132,7 +132,7 @@ a{color:inherit}
   font-family:var(--letrero);text-transform:uppercase;letter-spacing:.16em;font-size:14px;font-weight:600;
   text-decoration:none;color:#fff;background:var(--boton);
   border:0;border-radius:999px;padding:12px 26px;cursor:pointer;
-  box-shadow:0 0 18px rgba(138,77,255,.55);
+  box-shadow:0 0 18px rgba(255,45,149,.55);
   transition:transform .15s ease,box-shadow .15s ease;
 }
 .boton:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(255,63,164,.7)}
@@ -143,10 +143,10 @@ a{color:inherit}
 .foto{
   position:relative;overflow:hidden;
   background:
-    repeating-linear-gradient(135deg,rgba(201,168,255,.06) 0 10px,transparent 10px 20px),
-    linear-gradient(180deg,var(--indigo),#170d3d);
+    repeating-linear-gradient(135deg,rgba(255,159,208,.06) 0 10px,transparent 10px 20px),
+    linear-gradient(180deg,var(--indigo),#23052a);
   border:1.5px solid var(--lavanda);
-  box-shadow:0 0 0 4px var(--noche),0 0 0 5px var(--linea),0 0 26px rgba(138,77,255,.45);
+  box-shadow:0 0 0 4px var(--noche),0 0 0 5px var(--linea),0 0 26px rgba(255,45,149,.45);
   display:flex;align-items:center;justify-content:center;
 }
 .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
@@ -162,12 +162,12 @@ a{color:inherit}
   border:10px solid var(--perla);border-bottom-width:40px;
   box-shadow:0 0 0 1px var(--linea),0 0 30px rgba(255,138,107,.4);
 }
-.frase-galeria{font-family:var(--serif);font-size:18px;letter-spacing:.06em;color:var(--perla);text-wrap:balance;max-width:24ch;text-shadow:0 0 12px rgba(138,77,255,.6)}
+.frase-galeria{font-family:var(--serif);font-size:18px;letter-spacing:.06em;color:var(--perla);text-wrap:balance;max-width:24ch;text-shadow:0 0 12px rgba(255,45,149,.6)}
 
 /* ---------- Cuenta regresiva (tablero de Times Square) ---------- */
 .tablero{
   display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;
-  background:#0b0620;border:1px solid var(--linea);border-radius:10px;padding:16px 10px;
+  background:#0a0110;border:1px solid var(--linea);border-radius:10px;padding:16px 10px;
   background-image:radial-gradient(rgba(255,199,107,.10) 1px,transparent 1.2px);background-size:6px 6px;
 }
 .tablero b{
@@ -181,19 +181,19 @@ a{color:inherit}
 .boleto{
   position:relative;width:100%;
   display:grid;grid-template-columns:1fr 112px;
-  background:linear-gradient(135deg,#efe4ff 0%,#ffd3ea 55%,#ffd9c4 100%);color:var(--indigo);
+  background:linear-gradient(135deg,#fff6dc 0%,#ffe3f1 55%,#ffd57a 100%);color:var(--indigo);
   border-radius:12px;text-align:left;
-  box-shadow:0 0 30px rgba(138,77,255,.45);
+  box-shadow:0 0 30px rgba(255,45,149,.45);
 }
 .boleto-cuerpo{padding:20px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.boleto-encabezado{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:var(--letrero);letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#6a3fd6}
+.boleto-encabezado{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:var(--letrero);letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:#b0106a}
 .boleto h3{font-family:var(--serif);font-size:22px;line-height:1.2;font-weight:600;color:var(--indigo)}
 .dato{display:grid;grid-template-columns:72px 1fr;gap:8px;font-size:14px;line-height:1.4}
-.dato dt{font-family:var(--letrero);text-transform:uppercase;letter-spacing:.14em;font-size:11px;padding-top:2px;color:#7a45d8}
+.dato dt{font-family:var(--letrero);text-transform:uppercase;letter-spacing:.14em;font-size:11px;padding-top:2px;color:#b0106a}
 .dato dd{margin:0;font-weight:600}
 .boleto dl{margin:0;display:flex;flex-direction:column;gap:6px}
 .talon{
-  border-left:2px dashed rgba(37,23,99,.35);
+  border-left:2px dashed rgba(58,10,63,.35);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
   font-family:var(--letrero);text-transform:uppercase;text-align:center;padding:14px 8px;
 }
@@ -212,13 +212,13 @@ a{color:inherit}
 /* ---------- Formularios ---------- */
 .tarjeta{
   width:100%;text-align:left;
-  background:rgba(37,23,99,.55);border:1px solid var(--linea);border-radius:14px;padding:20px 18px;
+  background:rgba(58,10,63,.55);border:1px solid var(--linea);border-radius:14px;padding:20px 18px;
   display:flex;flex-direction:column;gap:14px;
 }
 .campo{display:flex;flex-direction:column;gap:6px}
 .campo label{font-family:var(--letrero);text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--dorado)}
 input,select{
-  font:inherit;color:var(--perla);background:rgba(11,6,32,.8);
+  font:inherit;color:var(--perla);background:rgba(10,1,16,.8);
   border:1px solid var(--linea);border-radius:8px;padding:11px 12px;width:100%;
 }
 input::placeholder{color:rgba(207,194,234,.55)}
@@ -233,7 +233,7 @@ input::placeholder{color:rgba(207,194,234,.55)}
 .aviso{font-size:13px;color:var(--dorado);min-height:1.2em}
 
 /* ---------- Regalos ---------- */
-.bolsa{width:84px;height:auto;filter:drop-shadow(0 0 12px rgba(138,77,255,.6))}
+.bolsa{width:84px;height:auto;filter:drop-shadow(0 0 12px rgba(255,45,149,.6))}
 
 /* ---------- Pie ---------- */
 .pie{padding-block:64px 90px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
@@ -247,8 +247,8 @@ input::placeholder{color:rgba(207,194,234,.55)}
   right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
   display:flex;align-items:center;justify-content:center;
   width:50px;height:50px;padding:0;cursor:pointer;
-  color:var(--dorado);background:rgba(37,23,99,.92);border:1.5px solid var(--lavanda);border-radius:999px;
-  box-shadow:0 0 18px rgba(138,77,255,.6);
+  color:var(--dorado);background:rgba(58,10,63,.92);border:1.5px solid var(--lavanda);border-radius:999px;
+  box-shadow:0 0 18px rgba(255,45,149,.6);
 }
 .musica svg{width:22px;height:22px;fill:currentColor}
 .musica[aria-pressed="true"] svg{animation:latido 1.2s ease-in-out infinite}
@@ -263,12 +263,148 @@ input::placeholder{color:rgba(207,194,234,.55)}
   .boleto h3{font-size:20px}
   .dato{grid-template-columns:66px 1fr}
   .boleto{grid-template-columns:1fr}
-  .talon{border-left:0;border-top:2px dashed rgba(37,23,99,.35);flex-direction:row;gap:10px;flex-wrap:wrap}
+  .talon{border-left:0;border-top:2px dashed rgba(58,10,63,.35);flex-direction:row;gap:10px;flex-wrap:wrap}
   .talon .hora{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){
   .nombre,.musica[aria-pressed="true"] svg{animation:none}
   .boton{transition:none}
+}
+
+/* ---------- Sobre de entrada ---------- */
+body.cerrada{overflow:hidden;height:100vh}
+.sobre-pantalla{
+  position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  padding:24px 16px;text-align:center;overflow:hidden;
+  background:radial-gradient(circle at 50% 45%,#7a0f5c 0%,#35063f 45%,#12021c 100%);
+  transition:opacity .9s ease,visibility .9s;
+}
+.sobre-pantalla.fuera{opacity:0;visibility:hidden}
+.sobre-titulo{font-family:var(--serif);letter-spacing:.32em;font-size:12px;text-transform:uppercase;color:var(--dorado)}
+.sobre-para{font-family:var(--script);font-size:38px;line-height:1.15;color:#fff;text-shadow:0 0 16px rgba(255,45,149,.9)}
+.sobre{
+  position:relative;width:min(86vw,340px);aspect-ratio:10/7;border:0;padding:0;background:none;cursor:pointer;
+  perspective:900px;animation:flotar 3.2s ease-in-out infinite;
+}
+.sobre span{position:absolute;display:block}
+.sobre .fondo-sobre{inset:0;border-radius:10px;background:#5c0b45;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 50px rgba(255,45,149,.55)}
+.sobre .carta{
+  left:7%;right:7%;top:8%;bottom:8%;z-index:1;border-radius:6px;background:linear-gradient(160deg,#fffaf0,#ffe0ef);
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:9%;
+  color:#7a0f5c;font-family:var(--serif);letter-spacing:.18em;font-size:11px;text-transform:uppercase;
+  transition:transform 1s .55s cubic-bezier(.2,.8,.2,1);
+}
+.sobre .carta i{font-style:normal;font-family:var(--script);font-size:34px;letter-spacing:0;text-transform:none;line-height:1.2}
+.sobre .bolsillo{inset:0;z-index:2;border-radius:10px;background:linear-gradient(180deg,#b5126f,#7a0f5c);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.sobre .bolsillo::after{content:"";position:absolute;inset:0;background:linear-gradient(15deg,rgba(255,213,122,.22),transparent 45%),linear-gradient(-15deg,rgba(255,213,122,.22),transparent 45%)}
+.sobre .solapa{
+  left:0;right:0;top:0;height:62%;z-index:3;transform-origin:top;
+  background:linear-gradient(180deg,#d6187f,#a80f68);clip-path:polygon(0 0,100% 0,50% 100%);
+  transition:transform .7s ease,z-index 0s .35s;
+}
+.sobre .sello{
+  left:50%;top:60%;z-index:4;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-weight:600;font-size:24px;color:#5c2f00;
+  background:radial-gradient(circle at 35% 30%,#fff3c4,#ffd57a 40%,#c8902b 100%);
+  box-shadow:0 0 0 5px rgba(255,213,122,.35),0 6px 18px rgba(0,0,0,.5);
+  animation:palpitar 1.6s ease-in-out infinite;transition:opacity .3s,transform .3s;
+}
+.sobre.abierto{animation:none}
+.sobre.abierto .solapa{transform:rotateX(180deg);z-index:0}
+.sobre.abierto .sello{opacity:0;transform:scale(1.6);animation:none}
+.sobre.abierto .carta{transform:translateY(-58%)}
+.toca{font-family:var(--script);font-size:38px;color:var(--dorado);text-shadow:0 0 14px rgba(255,213,122,.8);animation:respirar 1.6s ease-in-out infinite}
+.saltar{
+  position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;cursor:pointer;
+  font-family:var(--letrero);letter-spacing:.16em;text-transform:uppercase;font-size:12px;
+  color:var(--dorado);background:rgba(18,2,28,.6);border:1px solid var(--linea);border-radius:999px;padding:7px 16px;
+}
+
+/* ---------- Portada animada ---------- */
+.portada{display:flex;flex-direction:column;align-items:center;justify-content:space-between;overflow:hidden;padding:0 0 26px}
+.portada-texto{padding-top:30px;width:100%}
+.marquesina{font-size:12px;color:var(--dorado)}
+.marquesina span{display:inline-block;white-space:pre;animation:caer .7s both;animation-delay:calc(var(--i) * 45ms + .3s)}
+.tiara{animation:caer 1.1s .9s both;filter:drop-shadow(0 0 10px rgba(255,213,122,.9))}
+.xv{
+  font-size:clamp(108px,34vw,168px);
+  background:linear-gradient(110deg,#fff 0%,#ffd57a 18%,#fff 32%,#ff8cc6 48%,#fff 62%,#ffd57a 80%,#fff 100%);
+  background-size:260% 100%;-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 0 4px rgba(255,255,255,.8)) drop-shadow(0 0 18px rgba(255,45,149,1)) drop-shadow(0 0 40px rgba(255,45,149,.7));
+  animation:brillar 4s linear infinite,aparecer 1.2s 1.2s both;
+}
+.nombre{color:#fff;text-shadow:0 0 8px #ff2d95,0 0 22px #ff2d95,0 2px 4px rgba(0,0,0,.6);animation:escribir 2.2s 1.9s both}
+.fecha-linea,.dia-semana{animation:subir 1s 3s both}
+.fecha-linea span{border-color:var(--dorado)}
+.portada-pie{position:relative;z-index:2;width:100%;max-width:520px;padding:0 16px;display:flex;flex-direction:column;align-items:center;gap:14px;animation:subir 1s 3.4s both}
+.placa{
+  width:min(100%,360px);text-align:center;padding:12px 16px;border-radius:22px;
+  background:rgba(18,2,28,.88);border:2px solid var(--dorado);box-shadow:0 0 24px rgba(255,213,122,.45),inset 0 0 0 4px rgba(255,213,122,.14);
+}
+.placa strong{display:block;font-family:var(--script);font-weight:400;font-size:30px;line-height:1.2;color:var(--dorado)}
+.placa p{font-family:var(--serif);font-size:12px;letter-spacing:.08em;color:#fff}
+.placa b{font-family:var(--letrero);font-size:24px;color:var(--dorado);padding:0 4px;vertical-align:-3px}
+.ver{font-size:15px;padding:14px 34px;border:2px solid var(--dorado);animation:palpitar 1.8s ease-in-out infinite}
+body.cerrada .portada *{animation-play-state:paused!important}
+
+/* ---------- Texto y botones ---------- */
+.columna{background:linear-gradient(180deg,rgba(18,2,28,0) 0,rgba(18,2,28,.9) 120px);overflow:hidden}
+.titulo{font-size:52px;background-size:220% 100%;animation:brillar 5s linear infinite;filter:drop-shadow(0 0 10px rgba(255,45,149,.75))}
+.parrafo{color:var(--suave);font-size:16px}
+.nota{color:#fff}
+.letrero{color:#fff;background:#c20e72;border-color:var(--dorado)}
+.letrero small{color:var(--dorado)}
+.boton{background-size:200% 100%;animation:brillar 3s linear infinite;border:1px solid var(--dorado)}
+.boton.ver{animation:palpitar 1.8s ease-in-out infinite}
+.tablero{border:2px solid var(--dorado);box-shadow:0 0 26px rgba(255,213,122,.35)}
+
+/* Aparición al bajar */
+.js .revela{opacity:0;transform:translateY(46px) scale(.96);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+.js .seccion > .revela:nth-child(2){transition-delay:.12s}
+.js .seccion > .revela:nth-child(3){transition-delay:.24s}
+.js .seccion > .revela:nth-child(4){transition-delay:.36s}
+
+/* ---------- Fotos grandes de borde a borde ---------- */
+.foto-grande{
+  position:relative;margin:56px calc(-1 * max(16px,env(safe-area-inset-right,0px))) 0;
+  height:min(150vw,780px);max-height:96vh;min-height:460px;overflow:hidden;
+  border-block:2px solid var(--dorado);box-shadow:0 0 34px rgba(255,45,149,.6);
+}
+.foto-grande .foto{position:absolute;inset:0;border:0;box-shadow:none;border-radius:0}
+.foto-grande .foto img{animation:acercar 14s ease-in-out infinite alternate}
+.foto-grande::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 62%,rgba(18,2,28,.85) 100%)}
+.foto-grande figcaption{
+  position:absolute;left:12px;right:12px;bottom:18px;z-index:2;text-align:center;
+  font-family:var(--script);font-size:42px;line-height:1.15;color:#fff;text-shadow:0 0 12px #ff2d95,0 2px 6px rgba(0,0,0,.8);
+}
+
+/* ---------- Sobre de regalos ---------- */
+.sobre-regalo{width:min(78vw,300px);margin-top:10px}
+.sobre-regalo .carta{font-family:var(--texto);text-transform:none;letter-spacing:0;font-size:12px;line-height:1.45;padding:7% 10px 0;text-align:center}
+.sobre-regalo .carta i{font-size:28px}
+.sobre-regalo .sello{width:62px;height:62px;margin:-31px 0 0 -31px;font-size:26px}
+.sobre-regalo.abierto{margin-top:110px}
+.sobre-regalo.abierto .carta{transform:translateY(-62%);z-index:3}
+.regalo-texto{min-height:1.4em}
+
+/* ---------- Destellos ---------- */
+#destellos{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none}
+
+@keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes palpitar{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes respirar{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes brillar{from{background-position:220% 0}to{background-position:-40% 0}}
+@keyframes caer{from{opacity:0;transform:translateY(-22px)}to{opacity:1;transform:none}}
+@keyframes subir{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes aparecer{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}
+@keyframes escribir{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% 0)}}
+@keyframes acercar{from{transform:scale(1)}to{transform:scale(1.12)}}
+@media (max-width:400px){.titulo{font-size:44px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  #destellos{display:none}
 }
 </style>
 <style>[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
@@ -276,11 +412,27 @@ input::placeholder{color:rgba(207,194,234,.55)}
 <body>
 
 <div class="fondo" aria-hidden="true"></div>
+<canvas id="destellos" aria-hidden="true"></canvas>
+
+<!-- ============ SOBRE PARA ABRIR ============ -->
+<div class="sobre-pantalla" id="entrada">
+  <button class="saltar" id="saltar" type="button">Saltar</button>
+  <p class="sobre-titulo">Tienes una invitación</p>
+  <p class="sobre-para" id="sobre-para">Para ti</p>
+  <button class="sobre" id="abrir" type="button" aria-label="Abrir la invitación">
+    <span class="fondo-sobre"></span>
+    <span class="carta">Mis XV años<i>María Fernanda</i></span>
+    <span class="bolsillo"></span>
+    <span class="solapa"></span>
+    <span class="sello">XV</span>
+  </button>
+  <p class="toca">Toca para abrir</p>
+</div>
 
 <!-- ============ PORTADA ============ -->
 <header class="portada">
   <div class="portada-texto">
-    <p class="marquesina">Una noche en Nueva York</p>
+    <p class="marquesina" aria-label="Una noche en Nueva York"><span style="--i:0">U</span><span style="--i:1">n</span><span style="--i:2">a</span><span style="--i:3"> </span><span style="--i:4">n</span><span style="--i:5">o</span><span style="--i:6">c</span><span style="--i:7">h</span><span style="--i:8">e</span><span style="--i:9"> </span><span style="--i:10">e</span><span style="--i:11">n</span><span style="--i:12"> </span><span style="--i:13">N</span><span style="--i:14">u</span><span style="--i:15">e</span><span style="--i:16">v</span><span style="--i:17">a</span><span style="--i:18"> </span><span style="--i:19">Y</span><span style="--i:20">o</span><span style="--i:21">r</span><span style="--i:22">k</span></p>
     <img class="tiara" src="assets/tiara.webp" alt="">
     <p class="xv" aria-label="Quince">XV</p>
     <h1 class="nombre">María Fernanda</h1>
@@ -289,13 +441,20 @@ input::placeholder{color:rgba(207,194,234,.55)}
     </div>
     <p class="dia-semana">SÁBADO · 9:00 P.M.</p>
   </div>
+  <div class="portada-pie">
+    <div class="placa">
+      <strong id="placa-nombre">Invitado especial</strong>
+      <p id="placa-puestos">Te esperamos para celebrar</p>
+    </div>
+    <a class="boton ver" href="#invitacion" id="ver">Ver invitación</a>
+  </div>
 </header>
 
-<main class="columna">
+<main class="columna" id="invitacion">
 
   <!-- ============ FOTO PRINCIPAL ============ -->
+  <figure class="foto-grande"><div class="foto" data-foto="principal" role="img" aria-label="Foto de María Fernanda"></div><figcaption class="revela">Mis XV años</figcaption></figure>
   <section class="seccion">
-    <div class="foto foto-principal" data-foto="principal" role="img" aria-label="Foto de María Fernanda"></div>
     <p class="parrafo">Hay sueños que brillan como las luces de la ciudad. Esta noche quiero celebrar los míos contigo, en la ciudad que nunca duerme.</p>
   </section>
 
@@ -339,7 +498,7 @@ input::placeholder{color:rgba(207,194,234,.55)}
     </a>
   </section>
 
-  <figure class="foto-suelta polaroid" style="--giro:-3deg"><div class="foto" data-foto="1" role="img" aria-label="Foto de María Fernanda"></div></figure>
+  <figure class="foto-grande"><div class="foto" data-foto="1" role="img" aria-label="Foto de María Fernanda"></div><figcaption class="revela">Un sueño hecho noche</figcaption></figure>
 
   <!-- ============ DRESS CODE ============ -->
   <section class="seccion" aria-labelledby="t-vestimenta">
@@ -370,16 +529,19 @@ input::placeholder{color:rgba(207,194,234,.55)}
   <!-- ============ REGALOS ============ -->
   <section class="seccion" aria-labelledby="t-regalos">
     <span class="letrero">Madison Ave <small>Regalos</small></span>
-    <svg class="bolsa" viewBox="0 0 80 96" aria-hidden="true">
-      <path d="M26 30 V22 a14 14 0 0 1 28 0 V30" fill="none" stroke="#ffc76b" stroke-width="4"/>
-      <path d="M10 30 H70 L74 92 H6 Z" fill="#8a4dff"/>
-      <path d="M40 72 c-8-6-13-10-13-15a6 6 0 0 1 13-2a6 6 0 0 1 13 2c0 5-5 9-13 15z" fill="#ffd9f0"/>
-    </svg>
     <h2 class="titulo" id="t-regalos">Mesa de regalos</h2>
-    <p class="parrafo">Tu presencia es mi mejor regalo. Si deseas tener un detalle conmigo, el día de la fiesta habrá lluvia de sobres.</p>
+    <p class="parrafo">Tu presencia es mi mejor regalo.</p>
+    <button class="sobre sobre-regalo" id="regalo" type="button" aria-expanded="false" aria-controls="regalo-texto">
+      <span class="fondo-sobre"></span>
+      <span class="carta"><i>Lluvia de sobres</i><span id="regalo-texto" style="position:static">Si deseas tener un detalle conmigo, el día de la fiesta habrá lluvia de sobres.</span></span>
+      <span class="bolsillo"></span>
+      <span class="solapa"></span>
+      <span class="sello">♥</span>
+    </button>
+    <p class="nota" id="regalo-pista">Toca el sobre para abrirlo</p>
   </section>
 
-  <figure class="foto-suelta arco"><div class="foto" data-foto="2" role="img" aria-label="Foto de María Fernanda"></div></figure>
+  <figure class="foto-grande"><div class="foto" data-foto="2" role="img" aria-label="Foto de María Fernanda"></div><figcaption class="revela">Te espero</figcaption></figure>
 
   <!-- ============ PLAYLIST ============ -->
   <section class="seccion" aria-labelledby="t-playlist">
@@ -553,6 +715,106 @@ input::placeholder{color:rgba(207,194,234,.55)}
     if (audio.paused){ audio.play().catch(function(){}); btnMusica.setAttribute("aria-pressed","true"); }
     else { audio.pause(); btnMusica.setAttribute("aria-pressed","false"); }
   });
+
+  // ---------- Placa de la portada y del sobre ----------
+  if (invNombre){
+    document.getElementById("placa-nombre").textContent = invNombre;
+    document.getElementById("sobre-para").textContent = invNombre;
+  }
+  if (invPuestos) document.getElementById("placa-puestos").innerHTML =
+    "Hemos reservado para " + (invPuestos === 1 ? "ti" : "ustedes") + " <b>" + invPuestos + "</b> " + (invPuestos === 1 ? "puesto" : "puestos");
+
+  // ---------- Destellos y fuegos artificiales ----------
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lienzo = document.getElementById("destellos"), ctx = lienzo.getContext("2d");
+  var ancho = 0, alto = 0, polvo = [], chispas = [];
+  var colores = ["#ffd57a", "#ffffff", "#ff8cc6", "#ff2d95"];
+  function medir(){
+    var r = Math.min(2, window.devicePixelRatio || 1);
+    ancho = lienzo.clientWidth; alto = lienzo.clientHeight;
+    lienzo.width = ancho * r; lienzo.height = alto * r; ctx.setTransform(r, 0, 0, r, 0, 0);
+  }
+  function estallar(x, y){
+    if (quieto) return;
+    var color = colores[Math.floor(Math.random() * colores.length)];
+    for (var i = 0; i < 46; i++){
+      var a = i / 46 * Math.PI * 2, v = 1 + Math.random() * 2.6;
+      chispas.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, vida: 1, color: color });
+    }
+  }
+  function dibujar(t){
+    ctx.clearRect(0, 0, ancho, alto);
+    polvo.forEach(function(p){
+      p.y -= p.v; if (p.y < -8){ p.y = alto + 8; p.x = Math.random() * ancho; }
+      var luz = .25 + .75 * Math.abs(Math.sin(t / 600 + p.f));
+      ctx.globalAlpha = luz; ctx.fillStyle = p.color;
+      var s = p.r * (1 + luz);
+      ctx.beginPath(); ctx.moveTo(p.x, p.y - s * 2); ctx.quadraticCurveTo(p.x, p.y, p.x + s * 2, p.y);
+      ctx.quadraticCurveTo(p.x, p.y, p.x, p.y + s * 2); ctx.quadraticCurveTo(p.x, p.y, p.x - s * 2, p.y);
+      ctx.quadraticCurveTo(p.x, p.y, p.x, p.y - s * 2); ctx.fill();
+    });
+    chispas = chispas.filter(function(c){ return c.vida > 0; });
+    chispas.forEach(function(c){
+      c.x += c.vx; c.y += c.vy; c.vy += .025; c.vida -= .014;
+      ctx.globalAlpha = Math.max(0, c.vida); ctx.fillStyle = c.color;
+      ctx.beginPath(); ctx.arc(c.x, c.y, 2.2, 0, Math.PI * 2); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(dibujar);
+  }
+  if (!quieto){
+    medir(); window.addEventListener("resize", medir);
+    for (var k = 0; k < 34; k++) polvo.push({ x: Math.random() * ancho, y: Math.random() * alto,
+      r: .8 + Math.random() * 1.8, v: .12 + Math.random() * .4, f: Math.random() * 6, color: colores[k % 3] });
+    requestAnimationFrame(dibujar);
+  }
+  function fiesta(){
+    [[.22,.22],[.8,.16],[.5,.4],[.18,.55],[.82,.5]].forEach(function(p, i){
+      setTimeout(function(){ estallar(ancho * p[0], alto * p[1]); }, i * 380);
+    });
+  }
+
+  // ---------- Sobre de entrada ----------
+  var entrada = document.getElementById("entrada"), abrir = document.getElementById("abrir");
+  document.body.classList.add("cerrada");
+  window.scrollTo(0, 0);
+  function entrar(){
+    entrada.classList.add("fuera");
+    document.body.classList.remove("cerrada");
+    fiesta();
+  }
+  abrir.addEventListener("click", function(){
+    if (abrir.classList.contains("abierto")) return;
+    abrir.classList.add("abierto");
+    // El toque permite que la canción empiece sola
+    audio.play().then(function(){ btnMusica.setAttribute("aria-pressed", "true"); }).catch(function(){});
+    setTimeout(entrar, quieto ? 0 : 1900);
+  });
+  document.getElementById("saltar").addEventListener("click", entrar);
+  document.getElementById("ver").addEventListener("click", function(e){
+    e.preventDefault();
+    document.getElementById("invitacion").scrollIntoView({ behavior: quieto ? "auto" : "smooth" });
+  });
+
+  // ---------- Sobre de regalos ----------
+  var regalo = document.getElementById("regalo");
+  regalo.addEventListener("click", function(){
+    var abierto = regalo.classList.toggle("abierto");
+    regalo.setAttribute("aria-expanded", abierto ? "true" : "false");
+    document.getElementById("regalo-pista").textContent = abierto ? "Gracias por tu cariño" : "Toca el sobre para abrirlo";
+    if (abierto){ var c = regalo.getBoundingClientRect(); estallar(c.left + c.width / 2, c.top); }
+  });
+
+  // ---------- Aparición al bajar ----------
+  if ("IntersectionObserver" in window){
+    var ver = new IntersectionObserver(function(lista){
+      lista.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("visto"); ver.unobserve(e.target); } });
+    }, { threshold: .12 });
+    document.documentElement.classList.add("js");
+    document.querySelectorAll(".seccion > *, .foto-grande figcaption, .pie > *").forEach(function(el){
+      el.classList.add("revela"); ver.observe(el);
+    });
+  }
 
 })();
 </script>
